@@ -82,6 +82,16 @@ section + section { border-top: 1px solid var(--rule); }
 .unit-meta a { font-weight: 400; }
 .note { color: var(--muted); font-size: 14px; }
 
+/* special offers */
+.offers { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 16px; }
+.offer { background: var(--surface); border: 1px solid var(--walnut); border-radius: 6px; padding: 20px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.offer-tag { font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--walnut); }
+.offer-price { font-size: 32px; font-weight: 400; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.offer-price small { font-size: 15px; color: var(--muted); margin-left: 4px; }
+.offer-name { font-weight: 500; }
+.offer-meta { color: var(--muted); font-size: 15px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.offer .btn { margin-top: 10px; min-height: 44px; align-self: flex-start; }
+
 /* gallery */
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .gallery figure { margin: 0; min-width: 0; }
@@ -163,6 +173,24 @@ footer { padding-block: 32px 48px; border-top: 1px solid var(--rule); color: var
     <ul class="facts">
       <li>Freehold title</li><li>Foreign quota</li><li>Completed building</li><li>Near BTS Sala Daeng &amp; MRT Silom</li>
     </ul>
+  </section>
+
+  <section id="offers">
+    <span class="eyebrow">New campaign · Nexspace Realty</span>
+    <h2>Special offers</h2>
+    <div class="offers">
+      <div class="offer"><span class="offer-tag">Special offer</span>
+        <span class="offer-price">19.9<small>MB THB</small></span>
+        <span class="offer-name">85 sqm · Two bedrooms</span>
+        <span class="offer-meta">Type C1 · Unfurnished · Resale by Nexspace Realty <a href="https://nexspace-realty.github.io/romm-convent-tour-21-01/" target="_blank" rel="noopener">360° tour</a></span>
+        <a class="btn btn-wa" href="https://wa.me/66980141559?text=Hi%2C%20I%27m%20interested%20in%20the%20Romm%20Convent%20special%20offer%3A%2085%20sqm%20two%20bedrooms%2C%2019.9%20MB.%20Please%20send%20details." target="_blank" rel="noopener">Ask about this unit</a></div>
+      <div class="offer"><span class="offer-tag">Special offer</span>
+        <span class="offer-price">34.8<small>MB THB</small></span>
+        <span class="offer-name">117 sqm · Two bedrooms plus</span>
+        <span class="offer-meta">Type C11 · Unfurnished · Resale by Nexspace Realty <a href="https://nexspace-realty.github.io/romm-convent-tour-504/" target="_blank" rel="noopener">360° tour</a></span>
+        <a class="btn btn-wa" href="https://wa.me/66980141559?text=Hi%2C%20I%27m%20interested%20in%20the%20Romm%20Convent%20special%20offer%3A%20117%20sqm%20two%20bedrooms%20plus%2C%2034.8%20MB.%20Please%20send%20details." target="_blank" rel="noopener">Ask about this unit</a></div>
+    </div>
+    <p class="note">Special offer prices for resale units listed by Nexspace Realty, subject to availability. 360° tours show a unit of the same type; finishes vary by unit.</p>
   </section>
 
   <section id="units">
